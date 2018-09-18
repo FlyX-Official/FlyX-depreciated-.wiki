@@ -1,7 +1,7 @@
 # WE FLY
 Team Members:
 * Mahesh
-* Nina 
+* Nina Lee
 * Bryce 
 * Matt
 ## Table of Contents 
