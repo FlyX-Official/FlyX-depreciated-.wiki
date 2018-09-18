@@ -3,7 +3,7 @@ Team Members:
 * Mahesh
 * Nina Lee
 * Bryce 
-* Matt
+* Matt Cagle
 ## Table of Contents 
 <ol><li>
 <p><a href="#introduction">Introduction</a></p>
