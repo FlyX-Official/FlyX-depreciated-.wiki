@@ -1,6 +1,28 @@
-# We FLy
+# WE FLY
 Team Members:
 * Mahesh
 * Nina 
 * Bryce 
 * Matt
+## Table of Contents 
+<ol><li>
+<p><a href="#introduction">Introduction</a></p>
+<p>1.1 <a href="#definitions">Definitions</a></p>
+</li>
+<li>
+<p><a href="#description">Description</a></p>
+</li>
+<li>
+<p><a href="#functionalrequirements">Functional Requirements</a></p>
+</li>
+<li>
+<p><a href="#toolsandlibraries">Tools and Libraries</a></p>
+<p>4.1 <a href="#unity">Unity</a></p>
+<p>4.2 <a href="#visualstudio">Visual Studio</a></p>
+<p>4.3 <a href="#clipstudiopaint">Clip Studio Paint</a></p>
+<p>4.4 <a href="#github">Github</a></p>
+<p>4.5 <a href="#drawio">Draw.io</a></p>
+<p>4.6 <a href="#googledrive">Google Drive</a></p>
+<p>4.7 <a href="#audacity">Audacity</a></p>
+</li>
+</ol>
