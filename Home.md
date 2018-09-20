@@ -27,4 +27,4 @@ Team Members:
 </li>
 </ol>
 
-<h2 id="intoduction">1. Introduction</h2>
+<h2 id="introduction">1. Introduction</h2>
