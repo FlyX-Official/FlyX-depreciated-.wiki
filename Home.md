@@ -7,7 +7,7 @@ Team Members:
 ## Table of Contents 
 <ol><li>
 <p><a href="#introduction">Introduction</a></p>
-<p>1.1 <a href="#definitions">Definitions</a></p>
+<p>1.1 <a href="#purpose">Purpose</a></p>
 </li>
 <li>
 <p><a href="#description">Description</a></p>
@@ -28,6 +28,6 @@ Team Members:
 </ol>
 
 <h2 id="introduction">1. Introduction</h2>
-<h3>1.1 Purpose</h3>
+<h3 id="purpose">1.1 Purpose</h3>
 <p>WeFly is a web application search engine that allows the user to find the cheapest flights from the designated airport and the surrounding airports near the designated airport which the user has chosen. This wiki serves as a collection of requirements for the development of this application. These requirements will be used as a guide to the development of the web application.(rough draft).
 </p>
