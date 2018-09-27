@@ -68,5 +68,8 @@ The server is responsible for processing all requests from all clients, then it 
 </P>
 <h2 id="vis">4. Visualizations</h2>
 <h3 id="wireframes">4.1 Wireframes</h3>
+<a href="https://github.com/We-Fly/wefly/tree/master/Visualizations/Wireframes"></a>
 <h3 id="flow">4.2 Flow Diagrams</h3>
+<a href="#"></a>
 <h3 id="usecase">4.3 Use-Case Diagrams</h3>
+<a href="https://github.com/We-Fly/wefly/tree/master/Visualizations/usecase"></a>
