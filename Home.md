@@ -18,6 +18,12 @@ Team Members:
 <li>
 <p><a href="#toolsandlibraries">Tools and Libraries</a></p>
 <p>4.1 <a href="#github">Github</a></p>
+<p>4.1 <a href="#sketch">Sketch</a></p>
+<p>4.1 <a href="#lucidchart">LucidChart</a></p>
+<p>4.1 <a href="#nodejs">Node.js</a></p>
+<p>4.1 <a href="#expressjs">Express.js</a></p>
+<p>4.1 <a href="#vuejs">Vue.js</a></p>
+<p>4.1 <a href="#databa">Database</a></p>
 </li>
 </ol>
 
