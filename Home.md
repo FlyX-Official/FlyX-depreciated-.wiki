@@ -17,19 +17,13 @@ Team Members:
 </li>
 <li>
 <p><a href="#toolsandlibraries">Tools and Libraries</a></p>
-<p>4.1 <a href="#unity">Unity</a></p>
-<p>4.2 <a href="#visualstudio">Visual Studio</a></p>
-<p>4.3 <a href="#clipstudiopaint">Clip Studio Paint</a></p>
-<p>4.4 <a href="#github">Github</a></p>
-<p>4.5 <a href="#drawio">Draw.io</a></p>
-<p>4.6 <a href="#googledrive">Google Drive</a></p>
-<p>4.7 <a href="#audacity">Audacity</a></p>
+<p>4.1 <a href="#github">Github</a></p>
 </li>
 </ol>
 
 <h2 id="introduction">1. Introduction</h2>
 <h3 id="purpose">1.1 Purpose</h3>
-<p>WeFly is a web application search engine that allows the user to find the cheapest flights from the designated airport and the surrounding airports near the designated airport which the user has chosen. This wiki serves as a collection of requirements for the development of this application. These requirements will be used as a guide to the development of the web application.(rough draft).
+<p>The idea behind WeFly(name pending) is to automate the process of finding the cheapest available airline tickets. There are many websites that exist to find cheap tickets, but they only search from one city to another. This is a one-to-one relationship. Our idea is to expand this search into a many-to-many relationship. Instead of searching for the cheapest tickets from a specific airport to a different specific airport, our website will search for the cheapest tickets from airports within a certain radius to airports within a certain radius. This enables a larger ticket dataset, which will inherently increase the odds of finding an extremely low priced airline ticket.
 </p>
 <h2>2. Description</h2>
 <img src="https://github.com/We-Fly/wefly/blob/master/Visualizations/usecase/Screenshot_from_2018-09-26_16-31-47.png?raw=true">
