@@ -11,7 +11,10 @@
 <p><a href="#description">Description</a></p>
 </li>
 <li>
-<p><a href="#functionalrequirements">Functional Requirements</a></p>
+<p><a href="#visual">Visualizations</a></p>
+<p>4.1 <a href="#purpose">Wireframes</a></p>
+<p>4.2 <a href="#process">Flow Diagrams</a></p>
+<p>4.3 <a href="#process">Use-Case Diagrams</a></p>
 </li>
 <li>
 <p><a href="#toolsandlibraries">Tools and Libraries</a></p>
@@ -48,16 +51,12 @@
 Whatever option we choose, we will then have to find the cheapest tickets and then display them on the front end. Each ticket object will contain a url of the source, which is where the user can actually purchase the ticket. 
 </p>
 <h2>3. Description</h2>
-<img src="https://github.com/We-Fly/wefly/blob/master/Visualizations/usecase/Screenshot_from_2018-09-26_16-31-47.png?raw=true">
-
-<h2> Client </h2>
-
-
-<h2>3.1.2 The Server</h2>
+<h3>3.1 The Client </h2>
+<h3>3.2 The Server</h2>
 <p>
 The server is responsible for processing all requests from all clients, then it interacts with the database if necessary, and then relays the responses back to the users. The server is always running, handling user requests or just gathering flight data up to the next 9 months for major destinations so we can get responses with very minimal latency</p>
 
-<h2>3.1.3 The Database ( elasticsearch )</h2>
+<h3>3.3 The Database ( elasticsearch )</h2>
 
 <p>The database is interacted through nodejs. The database will also store real-time information such as Airports, ticket prices, origin location( City, Country [lat,long] ), destination location( City, Country [lat,long] ), trip duration, origin departure time, destination arrival time, airline
 </P>
