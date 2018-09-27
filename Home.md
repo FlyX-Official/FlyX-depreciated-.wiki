@@ -9,12 +9,15 @@
 </li>
 <li>
 <p><a href="#description">Description</a></p>
+<p>3.1 <a href="#client">Client</a></p>
+<p>3.2 <a href="#server">Server</a></p>
+<p>4.3 <a href="#database">Database</a></p>
 </li>
 <li>
 <p><a href="#visual">Visualizations</a></p>
-<p>4.1 <a href="#purpose">Wireframes</a></p>
-<p>4.2 <a href="#process">Flow Diagrams</a></p>
-<p>4.3 <a href="#process">Use-Case Diagrams</a></p>
+<p>4.1 <a href="#wireframes">Wireframes</a></p>
+<p>4.2 <a href="#flow">Flow Diagrams</a></p>
+<p>4.3 <a href="#usecase">Use-Case Diagrams</a></p>
 </li>
 <li>
 <p><a href="#toolsandlibraries">Tools and Libraries</a></p>
