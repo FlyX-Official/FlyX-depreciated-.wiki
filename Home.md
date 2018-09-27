@@ -50,3 +50,14 @@ Whatever option we choose, we will then have to find the cheapest tickets and th
 <h2>3. Description</h2>
 <img src="https://github.com/We-Fly/wefly/blob/master/Visualizations/usecase/Screenshot_from_2018-09-26_16-31-47.png?raw=true">
 
+<h2> Client </h2>
+
+
+<h2>3.1.2 The Server</h2>
+<p>
+The server is responsible for processing all requests from all clients, then it interacts with the database if necessary, and then relays the responses back to the users. The server is always running, handling user requests or just gathering flight data up to the next 9 months for major destinations so we can get responses with very minimal latency</p>
+
+<h2>3.1.3 The Database ( elasticsearch )</h2>
+
+<p>The database is interacted through nodejs. The database will also store real-time information such as Airports, ticket prices, origin location( City, Country [lat,long] ), destination location( City, Country [lat,long] ), trip duration, origin departure time, destination arrival time, airline
+</P>
