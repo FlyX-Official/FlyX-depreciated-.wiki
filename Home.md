@@ -25,11 +25,15 @@
 </li>
 </ol>
 <h2 if="team">1. Team Members</h2>
-Team Members:
+
 * Mahesh
+
 * Nina Lee
+
 * Bryce 
+
 * Matt Cagle
+
 <h2 id="introduction">2. Introduction</h2>
 <h3 id="purpose">2.1 Purpose</h3>
 <p>The idea behind WeFly(name pending) is to automate the process of finding the cheapest available airline tickets. There are many websites that exist to find cheap tickets, but they only search from one city to another. This is a one-to-one relationship. Our idea is to expand this search into a many-to-many relationship. Instead of searching for the cheapest tickets from a specific airport to a different specific airport, our website will search for the cheapest tickets from airports within a certain radius to airports within a certain radius. This enables a larger ticket dataset, which will inherently increase the odds of finding an extremely low priced airline ticket.
