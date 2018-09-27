@@ -60,3 +60,7 @@ The server is responsible for processing all requests from all clients, then it 
 
 <p>The database is interacted through nodejs. The database will also store real-time information such as Airports, ticket prices, origin location( City, Country [lat,long] ), destination location( City, Country [lat,long] ), trip duration, origin departure time, destination arrival time, airline
 </P>
+<h2>4. Visualizations</h2>
+<h3>4.1 Wireframes</h3>
+<h3>4.2 Flow Diagrams</h3>
+<h3>4.3 Use-Case Diagrams</h3>
