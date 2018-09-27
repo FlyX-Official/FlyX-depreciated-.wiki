@@ -52,6 +52,9 @@ Whatever option we choose, we will then have to find the cheapest tickets and th
 </p>
 <h2>3. Description</h2>
 <h3>3.1 The Client </h2>
+<p> 
+The client is the user interactive experience. This is a web-application that users utilize to interact with the rest of the components. The client’s role is to use the location that was inputted by the user to acquire the city and the cities in the surrounding area. In addition, the client will also filter the cities with airports and display them on a map to visualize it. The client will also provide preferences that users can choose from, such as the radius of the surrounding cities, one-way flights, round trip prices, and a filter to filter the cheapest price on the flight tickets acquired from the server. Lastly, the client will display the ticket prices and store them in a data structure and filter out the cheapest tickets. 
+</p>
 <h3>3.2 The Server</h2>
 <p>
 The server is responsible for processing all requests from all clients, then it interacts with the database if necessary, and then relays the responses back to the users. The server is always running, handling user requests or just gathering flight data up to the next 9 months for major destinations so we can get responses with very minimal latency</p>
