@@ -30,7 +30,7 @@
 <p>5.7 <a href="#databa">Database</a></p>
 </li>
 </ol>
-<h2 if="team">1. Team Members</h2>
+<h2 id="team">1. Team Members</h2>
 
 * Mahesh
 
