@@ -32,11 +32,11 @@
 </ol>
 <h2 id="team">1. Team Members</h2>
 
-* Mahesh
+* Mahesh Ravuri
 
 * Nina Lee
 
-* Bryce 
+* Bryce Remick
 
 * Matt Cagle
 
