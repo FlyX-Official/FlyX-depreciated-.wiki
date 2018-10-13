@@ -11,23 +11,20 @@
 <p><a href="#description">Description</a></p>
 <p>3.1 <a href="#client">Client</a></p>
 <p>3.2 <a href="#server">Server</a></p>
-<p>4.3 <a href="#database">Database</a></p>
+<p>3.3 <a href="#database">Database</a></p>
 </li>
 <li>
+<p><a href="#requirement">Requirement</a></p>
+<p>4.1 <a href="#uiReq">UI Requirements</a></p>
+<p>4.2 <a href="#funcReq">Functional Requirements</a><p>
+<li>
 <p><a href="#vis">Visualizations</a></p>
-<p>4.1 <a href="#wireframes">Wireframes</a></p>
-<p>4.2 <a href="#flow">Flow Diagrams</a></p>
-<p>4.3 <a href="#usecase">Use-Case Diagrams</a></p>
+<p>5.1 <a href="#wireframes">Wireframes</a></p>
+<p>5.2 <a href="#flow">Flow Diagrams</a></p>
+<p>5.3 <a href="#usecase">Use-Case Diagrams</a></p>
 </li>
 <li>
 <p><a href="#toolsandlibraries">Tools and Libraries</a></p>
-<p>5.1 <a href="#github">Github</a></p>
-<p>5.2 <a href="#sketch">Sketch</a></p>
-<p>5.3 <a href="#lucidchart">LucidChart</a></p>
-<p>5.4 <a href="#nodejs">Node.js</a></p>
-<p>5.5 <a href="#expressjs">Express.js</a></p>
-<p>5.6 <a href="#vuejs">Vue.js</a></p>
-<p>5.7 <a href="#databa">Database</a></p>
 </li>
 </ol>
 <h2 id="team">1. Team Members</h2>
@@ -66,10 +63,160 @@ The server is responsible for processing all requests from all clients, then it 
 
 <p>The database is interacted through nodejs. The database will also store real-time information such as Airports, ticket prices, origin location( City, Country [lat,long] ), destination location( City, Country [lat,long] ), trip duration, origin departure time, destination arrival time, airline
 </P>
-<h2 id="vis">4. Visualizations</h2>
-<h3 id="wireframes">4.1 Wireframes</h3>
+
+<h2 id="requirement">4. Requirements</h2>
+<h3 id="uiReq">4.1 UI Requirements</h3>
+
+<h4><em>4.1.1 UI Requirement 1.1</em></h4>
+<p><strong>ID: UIR1</strong>
+<br>
+TITLE: Home Page
+<br>
+DESC: Once the page has loaded, the user will be presented with a few search bars and where they can input destinations, and dates; a Round Trip, One Way, and Search Button; and an empty sidebar in which the results will fill.
+<br>
+RAT: In order for the user to see his/her options
+<br>
+DEP: None.
+<br>
+</p>
+<h4><em>4.1.2 UI Requirement 1.2</em></h4>
+<p><strong>ID: UIR2</strong>
+<br>
+TITLE: Round Trip Button
+<br>
+DESC: Given that the user has clicked on this button, the Return search bar will remain
+<br>
+RAT: In order for the user to choose a return date
+<br>
+DEP: UIR1
+<br>
+</p>
+<h4><em>4.1.3 UI Requirement 1.3</em></h4>
+<p><strong>ID: UIR3</strong>
+<br>
+TITLE: One Way Button
+<br>
+DESC: Given that the user has clicked on this button, the Return search bar will disappear
+<br>
+RAT: In order for the user to only choose the departure date
+<br>
+DEP: UIR1
+<br>
+</p>
+<h4><em>4.1.4 UI Requirement 1.4</em></h4>
+<p><strong>ID: UIR4</strong>
+<br>
+TITLE: Departure Search Field 
+<br>
+DESC: Given that the user has clicked on this search field, the user will be able to enter their departure location
+<br>
+RAT: In order for the user to choose the departure location.
+<br>
+DEP: UIR1
+<br>
+</p>
+<h4><em>4.1.5 UI Requirement 1.5</em></h4>
+<p><strong>ID: UIR5</strong>
+<br>
+TITLE: Destination Search Field 
+<br>
+DESC: Given that the user has clicked on this search field, the user will be able to enter a destination location.
+<br>
+RAT: In order for the user to choose a destination location.
+<br>
+DEP: UIR1
+<br>
+</p>
+<h4><em>4.1.6 UI Requirement 1.6</em></h4>
+<p><strong>ID: UIR6</strong>
+<br>
+TITLE: Departure Date Calendar
+<br>
+DESC: Given that the user has selected this field, the user will be able to select their departure date.
+<br>
+RAT: In order for the user to select the day they wish to depart from the location.
+<br>
+DEP: UIR1
+<br>
+</p>
+<h4><em>4.1.7 UI Requirement 1.7</em></h4>
+<p><strong>ID: UIR7</strong>
+<br>
+TITLE: Return Date Calendar
+<br>
+DESC: Given that the user has selected this field, the user will be able to select their return date.
+<br>
+RAT: In order for the user to select the day they wish to be returning from the location.
+<br>
+DEP: UIR1, UIR3
+<br>
+</p>
+<h4><em>4.1.8 UI Requirement 1.8</em></h4>
+<p><strong>ID: UIR8</strong>
+<br>
+TITLE: Radius Slider Bar
+<br>
+DESC: Given that the user has selected this field, the user will be able to select the radius(in miles) of their departure and destination location.
+<br>
+RAT: In order for the user to select the radius of their locations, searching for nearby airports.
+<br>
+DEP: URI1
+<br>
+</p>
+<h4><em>4.1.9 UI Requirement 1.9</em></h4>
+<p><strong>ID: UIR9</strong>
+<br>
+TITLE: Search Button
+<br>
+DESC: Given that the user has clicked on this button or pressed Enter on their keyboard, the search will bring up an interactive web map of the destinations and the prices of the tickets of the selected destinations will be also be presented in the empty sidebar. 
+<br>
+RAT: In order for the user to be able to see their cheapest ticket option and see a map of the surrounding destinations of where the cheapest tickets are available for departure.
+<br>
+DEP: UIR1, UIR4, UIR5
+<br>
+</p>
+<h4><em>4.1.9 UI Requirement 1.9</em></h4>
+<p><strong>ID: UIR9</strong>
+<br>
+TITLE: Interactive Map
+<br>
+DESC: Given that the user has clicked on the search button, the user will be presented with a map of the locations chosen. If the user has chosen a radius for the locations, the map will also show the nearby airports of the locations chosen.
+<br>
+RAT: In order for the user to see the location of the departure and destination flight and the nearby airports of the locations.
+<br>
+DEP: UIR1, UIR8, UIR9
+<br>
+</p>
+<h4><em>4.1.10 UI Requirement 1.10</em></h4>
+<p><strong>ID: UIR10</strong>
+<br>
+TITLE: Sidebar
+<br>
+DESC: Given that the user has clicked on the search button, the user will be presented with flight tickets of his/her location and flight tickets of the nearby airports if the radius was chosen by the user.
+<br>
+RAT: In order for the user to see their flight ticket prices and nearby airport flight ticket prices, to find the cheapest option.
+<br>
+DEP: UIR1, UIR9
+<br>
+</p>
+
+
+<h2 id="vis">5. Visualizations</h2>
+<h3 id="wireframes">5.1 Wireframes</h3>
 <a href="https://github.com/We-Fly/wefly/tree/master/Visualizations/Wireframes">/master/Visualizations/Wireframes</a>
-<h3 id="flow">4.2 Flow Diagrams</h3>
+<h3 id="flow">5.2 Flow Diagrams</h3>
 <a href="https://github.com/We-Fly/wefly/tree/master/Visualizations/Flowcharts">/master/Visualizations/flowdiagrams</a>
-<h3 id="usecase">4.3 Use-Case Diagrams</h3>
+<h3 id="usecase">5.3 Use-Case Diagrams</h3>
 <a href="https://github.com/We-Fly/wefly/tree/master/Visualizations/Usecase">/master/Visualizations/usecase</a>
+
+<h2 id="toolsandlibraries">Tools and Libraries</h2>
+<ul>
+<li>Github</li>
+<li>Sketch</li>
+<li>LucidChart</li>
+<li>Node.js</li>
+<li>Express.js</li>
+<li>Vue.js</li>
+<li>Database</li>
+</ul>
+
