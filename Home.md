@@ -200,7 +200,7 @@ DEP: UIR1, UIR9
 <br>
 </p>
 
-<h3 id="funcReq">Functional Requirements</h3>
+<h3 id="funcReq">4.2 Functional Requirements</h3>
 <p>This section contains all of the functional and quality requirements of the software system.</p>
 <h4><em>4.2.1 Functional Requirement 1.1</em></h4>
 <p><strong>ID: FR1</strong>
