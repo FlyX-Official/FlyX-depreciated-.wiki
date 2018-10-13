@@ -14,7 +14,7 @@
 <p>3.3 <a href="#database">Database</a></p>
 </li>
 <li>
-<p><a href="#requirement">Requirement</a></p>
+<p><a href="#requirement">Requirements</a></p>
 <p>4.1 <a href="#uiReq">UI Requirements</a></p>
 <p>4.2 <a href="#funcReq">Functional Requirements</a><p>
 <li>
@@ -200,6 +200,60 @@ DEP: UIR1, UIR9
 <br>
 </p>
 
+<h3 id="funcReq">Functional Requirements</h3>
+<p>This section contains all of the functional and quality requirements of the software system.</p>
+<h4><em>4.2.1 Functional Requirement 1.1</em></h4>
+<p><strong>ID: FR1</strong>
+<br>
+TITLE: Access web application
+<br>
+DESC: A user should be able to go to the web application on any browser.
+<br>
+RAT: In order for the user to use the web application.
+<br>
+DEP: None.
+<br>
+</p>
+<h4><em>4.2.2 Functional Requirement 1.2</em></h4>
+<p><strong>ID: FR2</strong>
+<br>
+TITLE: Search
+<br>
+DESC: Given that the user has loaded the web application successfully, the user will be posed with a few search fields that they can fill out accordingly and buttons to choose whether they want a round trip or a one way trip. Those search fields are Departure, Destination, Departure Date, Return Date, and Radius (optional). The buttons are Round Trip and One Way trip. If the fields aren't fill out correctly, it'll throw an error message to the user. 
+<br>
+RAT: In order for the user to search for cheap flight tickets.
+<br>
+DEP: FR1
+<br>
+</p>
+<h4><em>4.2.3 Functional Requirement 1.3</em></h4>
+<p><strong>ID: FR3</strong>
+<br>
+TITLE: Search results in a map view
+<br>
+DESC: Given that the user has entered all the correct information in the search fields, the results will be displayed in an interactive map. 
+<ul>
+<li> On the map, the relevant flight departure and destination locations will be shown according to what locations the user has inputted.</li>
+<li> The surrounding airports of the departure and destination locations based on the radius</li>
+</ul>
+<br>
+RAT: The way results are displayed on a map
+<br>
+DEP: FR2
+<br>
+</p>
+<h4><em>4.2.4 Functional Requirement 1.4</em></h4>
+<p><strong>ID: FR4</strong>
+<br>
+TITLE: Search results in a list view
+<br>
+DESC: Given that the user has entered all the correct information in the search fields, the ticket results will be displayed in the sidebar. The results will be displayed in a top-down fashion where the top of the list are the cheapest tickets and the bottom of the list are the more expensive flight tickets.  
+<br>
+RAT: The way results are displayed in a list
+<br>
+DEP: FR2
+<br>
+</p>
 
 <h2 id="vis">5. Visualizations</h2>
 <h3 id="wireframes">5.1 Wireframes</h3>
