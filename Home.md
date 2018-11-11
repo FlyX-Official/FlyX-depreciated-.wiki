@@ -72,7 +72,7 @@ The server is responsible for processing all requests from all clients, then it 
 <br>
 TITLE: Home Page
 <br>
-DESC: Once the page has loaded, the user will be presented with a few search bars and where they can input destinations, and dates; a Round Trip, One Way, and Search Button; and an empty sidebar in which the results will fill.
+DESC: Once the page has loaded, the user will be presented with a few search bars where they can input destinations, dates; a Round Trip, One Way, and Search Button; an empty sidebar in which the results will fill, and an interactive map.
 <br>
 RAT: In order for the user to see his/her options
 <br>
