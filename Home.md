@@ -84,7 +84,7 @@ DEP: None.
 <br>
 TITLE: Round Trip Button
 <br>
-DESC: Given that the user has clicked on this button, the Return search bar will remain
+DESC: Given that the user has clicked on this button, the Return Date Calendar bar will remain
 <br>
 RAT: In order for the user to choose a return date
 <br>
@@ -96,7 +96,7 @@ DEP: UIR1
 <br>
 TITLE: One Way Button
 <br>
-DESC: Given that the user has clicked on this button, the Return search bar will disappear
+DESC: Given that the user has clicked on this button, the Return Date Calendar bar will disappear
 <br>
 RAT: In order for the user to only choose the departure date
 <br>
@@ -168,7 +168,7 @@ DEP: URI1
 <br>
 TITLE: Search Button
 <br>
-DESC: Given that the user has clicked on this button or pressed Enter on their keyboard, the search will bring up an interactive web map of the destinations and the prices of the tickets of the selected destinations will be also be presented in the empty sidebar. 
+DESC: Given that the user has clicked on this button or pressed Enter on their keyboard, the search will bring up an interactive web map of the destinations and the prices of the tickets of the selected destinations which will be presented in the empty sidebar. 
 <br>
 RAT: In order for the user to be able to see their cheapest ticket option and see a map of the surrounding destinations of where the cheapest tickets are available for departure.
 <br>
@@ -180,7 +180,7 @@ DEP: UIR1, UIR4, UIR5
 <br>
 TITLE: Interactive Map
 <br>
-DESC: Given that the user has clicked on the search button, the user will be presented with a map of the locations chosen. If the user has chosen a radius for the locations, the map will also show the nearby airports of the locations chosen.
+DESC: Given that the user has clicked on the search button, the user will be presented with a map of the locations chosen. If the user has chosen a radius for the locations, the map will also show the nearby airports of the locations chosen. In addition, the map will also display a line connecting the departing airport to the destination airport.
 <br>
 RAT: In order for the user to see the location of the departure and destination flight and the nearby airports of the locations.
 <br>
@@ -219,9 +219,9 @@ DEP: None.
 <br>
 TITLE: Search
 <br>
-DESC: Given that the user has loaded the web application successfully, the user will be posed with a few search fields that they can fill out accordingly and buttons to choose whether they want a round trip or a one way trip. Those search fields are Departure, Destination, Departure Date, Return Date, and Radius (optional). The buttons are Round Trip and One Way trip. If the fields aren't fill out correctly, it'll throw an error message to the user. 
+DESC: Given that the user has loaded the web application successfully, the user will be posed with a few search fields that they can fill out accordingly and buttons to choose whether they want a round trip or a one way trip. Those search fields are From, To, Departure Date, Return Date, and Radius (optional). The buttons are Round Trip and One Way trip. If the fields aren't fill out correctly, it'll throw an error message to the user. 
 <br>
-RAT: In order for the user to search for cheap flight tickets.
+RAT: In order for the user to search for cheap flight tickets based on the dates and their chosen airports.
 <br>
 DEP: FR1
 <br>
@@ -233,8 +233,8 @@ TITLE: Search results in a map view
 <br>
 DESC: Given that the user has entered all the correct information in the search fields, the results will be displayed in an interactive map. 
 <ul>
-<li> On the map, the relevant flight departure and destination locations will be shown according to what locations the user has inputted.</li>
-<li> The surrounding airports of the departure and destination locations based on the radius</li>
+<li> On the map, the relevant flight From and To locations will be shown according to what locations the user has inputted.</li>
+<li> The surrounding airports of the From and To locations based on the radius</li>
 </ul>
 <br>
 RAT: The way results are displayed on a map
@@ -247,7 +247,21 @@ DEP: FR2
 <br>
 TITLE: Search results in a list view
 <br>
-DESC: Given that the user has entered all the correct information in the search fields, the ticket results will be displayed in the sidebar. The results will be displayed in a top-down fashion where the top of the list are the cheapest tickets and the bottom of the list are the more expensive flight tickets.  
+DESC: 
+<ul>
+    <li>Given that the user has entered all the correct information in the search fields, the ticket results will be 
+     displayed in the sidebar. The results will be displayed in a top-down fashion where the top of the list are the 
+     tickets of the beginning date chosen till the ending date chosen.</li>
+    <li> The ticket will be shown in a box which will display:
+     <ol>
+         <li>The airport you're departing from, to the airport you'll arrive at</li>
+         <li>Ticket Price</li>
+         <li>The time and date from departure and the time and date of arrival</li>
+         <li>Duration of the flight</li>
+         <li>How many layovers the flight will have</li>
+     </ol>
+ </li>
+</ul>
 <br>
 RAT: The way results are displayed in a list
 <br>
