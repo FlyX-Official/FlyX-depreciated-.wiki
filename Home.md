@@ -67,7 +67,7 @@ The server is responsible for processing all requests from all clients, then it 
 <h2 id="requirement">4. Requirements</h2>
 <h3 id="uiReq">4.1 Non-Functional Requirements</h3>
 
-<h4><em>4.1.1 Non-Functional Requirements 1.1</em></h4>
+<h4><em>4.1.1 UI Requirements 1.1</em></h4>
 <p><strong>ID: NFR1</strong>
 <br>
 TITLE: Home Page
@@ -79,7 +79,7 @@ RAT: In order for the user to see his/her options
 DEP: None.
 <br>
 </p>
-<h4><em>4.1.2 Non-Functional Requirements 1.2</em></h4>
+<h4><em>4.1.2 UI Requirements 1.2</em></h4>
 <p><strong>ID: NFR2</strong>
 <br>
 TITLE: Round Trip Button
@@ -91,7 +91,7 @@ RAT: In order for the user to choose a return date
 DEP: NFR1
 <br>
 </p>
-<h4><em>4.1.3 Non-Functional Requirements 1.3</em></h4>
+<h4><em>4.1.3 UI Requirements 1.3</em></h4>
 <p><strong>ID: NFR3</strong>
 <br>
 TITLE: One Way Button
@@ -103,7 +103,7 @@ RAT: In order for the user to only choose the departure date
 DEP: NFR1
 <br>
 </p>
-<h4><em>4.1.4 Non-Functional Requirements 1.4</em></h4>
+<h4><em>4.1.4 UI Requirements 1.4</em></h4>
 <p><strong>ID: NFR4</strong>
 <br>
 TITLE: Departure Search Field 
@@ -115,7 +115,7 @@ RAT: In order for the user to choose the departure location.
 DEP: NFR1
 <br>
 </p>
-<h4><em>4.1.5 Non-Functional Requirements 1.5</em></h4>
+<h4><em>4.1.5 UI Requirements 1.5</em></h4>
 <p><strong>ID: NFR5</strong>
 <br>
 TITLE: Destination Search Field 
@@ -127,7 +127,7 @@ RAT: In order for the user to choose a destination location.
 DEP: NFR1
 <br>
 </p>
-<h4><em>4.1.6 Non-Functional Requirements 1.6</em></h4>
+<h4><em>4.1.6 UI Requirements 1.6</em></h4>
 <p><strong>ID: NFR6</strong>
 <br>
 TITLE: Departure Date Calendar
@@ -139,7 +139,7 @@ RAT: In order for the user to select the day they wish to depart from the locati
 DEP: NFR1
 <br>
 </p>
-<h4><em>4.1.7 Non-Functional Requirements 1.7</em></h4>
+<h4><em>4.1.7 UI Requirements 1.7</em></h4>
 <p><strong>ID: NFR7</strong>
 <br>
 TITLE: Return Date Calendar
@@ -151,7 +151,7 @@ RAT: In order for the user to select the day they wish to be returning from the 
 DEP: NFR1, NFR3
 <br>
 </p>
-<h4><em>4.1.8 Non-Functional Requirements 1.8</em></h4>
+<h4><em>4.1.8 UI Requirements 1.8</em></h4>
 <p><strong>ID: NFR8</strong>
 <br>
 TITLE: Radius Slider Bar
@@ -163,7 +163,7 @@ RAT: In order for the user to select the radius of their locations, searching fo
 DEP: NFI1
 <br>
 </p>
-<h4><em>4.1.9 Non-Functional Requirements 1.9</em></h4>
+<h4><em>4.1.9 UI Requirements 1.9</em></h4>
 <p><strong>ID: NFR9</strong>
 <br>
 TITLE: Search Button
@@ -175,7 +175,7 @@ RAT: In order for the user to be able to see their cheapest ticket option and se
 DEP: NFR1, NFR4, NFR5
 <br>
 </p>
-<h4><em>4.1.9 Non-Functional Requirements 1.9</em></h4>
+<h4><em>4.1.9 UI Requirements 1.9</em></h4>
 <p><strong>ID: NFR9</strong>
 <br>
 TITLE: Interactive Map
@@ -187,7 +187,7 @@ RAT: In order for the user to see the location of the departure and destination 
 DEP: NFR1, NFR8, NFR9
 <br>
 </p>
-<h4><em>4.1.10 Non-Functional Requirements 1.10</em></h4>
+<h4><em>4.1.10 UI Requirements 1.10</em></h4>
 <p><strong>ID: NFR10</strong>
 <br>
 TITLE: Sidebar
